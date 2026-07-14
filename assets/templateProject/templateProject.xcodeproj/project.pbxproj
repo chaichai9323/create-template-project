@@ -11,6 +11,7 @@
 		88AF5C5230061F2C00462A7E /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 88AF5C5130061F2C00462A7E /* UserNotifications.framework */; };
 		88AF5C5430061F2C00462A7E /* UserNotificationsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 88AF5C5330061F2C00462A7E /* UserNotificationsUI.framework */; };
 		88AF5C5E30061F2C00462A7E /* NotiExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 88AF5C4F30061F2C00462A7E /* NotiExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		88AF6481300653FD00462A7E /* OOGMacroKits in Frameworks */ = {isa = PBXBuildFile; productRef = 88AF6480300653FD00462A7E /* OOGMacroKits */; };
 		88F6ECD3E3E7CD3A6621D306 /* Pods_NotiExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A464F4DB093DBABB13B29E4 /* Pods_NotiExtension.framework */; };
 /* End PBXBuildFile section */
 
@@ -92,6 +93,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				88AF6481300653FD00462A7E /* OOGMacroKits in Frameworks */,
 				6E7262CC9CC9DDBED4FD8054 /* Pods_templateProject.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -229,6 +231,9 @@
 			);
 			mainGroup = 88AF5C2A30061EFB00462A7E;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				88AF647F300653FD00462A7E /* XCRemoteSwiftPackageReference "OOGMacroKits" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 88AF5C3430061EFB00462A7E /* Products */;
 			projectDirPath = "";
@@ -684,6 +689,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		88AF647F300653FD00462A7E /* XCRemoteSwiftPackageReference "OOGMacroKits" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/chaichai9323/OOGMacroKits";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.5;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		88AF6480300653FD00462A7E /* OOGMacroKits */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 88AF647F300653FD00462A7E /* XCRemoteSwiftPackageReference "OOGMacroKits" */;
+			productName = OOGMacroKits;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 88AF5C2B30061EFB00462A7E /* Project object */;
 }
