@@ -1,0 +1,4 @@
+interface:
+  display_name: "CreateTemplateProject"
+  short_description: "Create iOS projects and install ob-swift-figma."
+  default_prompt: "Use $create-template-project to create a new iOS project and install ob-swift-figma without running it."

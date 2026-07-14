@@ -1,0 +1,23 @@
+source 'https://github.com/CocoaPods/Specs.git'
+source 'https://github.com/retro-labs/specs-ios-swift.git'
+
+platform :ios, '17.0'
+
+target 'NotiExtension' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+
+  # Pods for NotiExtension
+
+end
+
+target 'templateProject' do
+  if File.exist?('./AppStoreEnv.rb');eval File.read('./AppStoreEnv.rb');end
+  use_frameworks!
+  
+  pod 'BaseOOG', :path => 'modules/BaseOOG'
+  pod 'StatsigHelper', :path => 'modules/StatsigHelper'
+  
+  pod 'OOGFontKit', '~> 17.1.13', subspecs: ['Poppins', 'Laien']
+
+end
