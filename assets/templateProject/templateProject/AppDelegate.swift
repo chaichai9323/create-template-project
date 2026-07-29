@@ -6,7 +6,7 @@ import IAPManager
 import AppsFlyerLib
 import FirebaseMessaging
 import Components
-import BaseOOG
+@_exported import BaseOOG
 import RevenueCat
 import MPEvent
 import FIREvents
