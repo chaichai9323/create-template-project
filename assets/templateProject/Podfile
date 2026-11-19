@@ -12,13 +12,6 @@ post_install do |installer|
    end
 end
 
-target 'NotiExtension' do
-  # Comment the next line if you don't want to use dynamic frameworks
-  use_frameworks!
-
-  # Pods for NotiExtension
-
-end
 
 target 'templateProject' do
   if File.exist?('./AppStoreEnv.rb');eval File.read('./AppStoreEnv.rb');end

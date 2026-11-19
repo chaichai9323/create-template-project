@@ -36,8 +36,8 @@ TODO: Add long description of the pod here.
   s.dependency 'Firebase/InAppMessaging'
   s.dependency 'Firebase/RemoteConfig'
   #IAPManager
-  s.dependency 'IAPManager/RC', '~> 11.6.5'
-  s.dependency 'IAPManager/Superwall', '~> 11.6.5'
+  s.dependency 'IAPManager/RC', '~> 11.8.0'
+  s.dependency 'IAPManager/Superwall', '~> 11.8.0'
   # FIREvent
   s.dependency 'FIREvents/Core', '~> 6.3.0'
   s.dependency 'FIREvents/FirebaseAdapter', '~> 6.3.0'

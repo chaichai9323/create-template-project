@@ -8,22 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		6E7262CC9CC9DDBED4FD8054 /* Pods_templateProject.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 04B20C00BDB0B0B93E459259 /* Pods_templateProject.framework */; };
-		88AF5C5230061F2C00462A7E /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 88AF5C5130061F2C00462A7E /* UserNotifications.framework */; };
-		88AF5C5430061F2C00462A7E /* UserNotificationsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 88AF5C5330061F2C00462A7E /* UserNotificationsUI.framework */; };
-		88AF5C5E30061F2C00462A7E /* NotiExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 88AF5C4F30061F2C00462A7E /* NotiExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		88AF6481300653FD00462A7E /* OOGMacroKits in Frameworks */ = {isa = PBXBuildFile; productRef = 88AF6480300653FD00462A7E /* OOGMacroKits */; };
-		88F6ECD3E3E7CD3A6621D306 /* Pods_NotiExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A464F4DB093DBABB13B29E4 /* Pods_NotiExtension.framework */; };
 /* End PBXBuildFile section */
-
-/* Begin PBXContainerItemProxy section */
-		88AF5C5C30061F2C00462A7E /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 88AF5C2B30061EFB00462A7E /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 88AF5C4E30061F2C00462A7E;
-			remoteInfo = NotiExtension;
-		};
-/* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
 		88AF5C6330061F2C00462A7E /* Embed Foundation Extensions */ = {
@@ -32,7 +18,6 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				88AF5C5E30061F2C00462A7E /* NotiExtension.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -46,7 +31,6 @@
 		6A464F4DB093DBABB13B29E4 /* Pods_NotiExtension.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_NotiExtension.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		739A03D804A29929DC571E88 /* Pods-NotiExtension.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NotiExtension.release.xcconfig"; path = "Target Support Files/Pods-NotiExtension/Pods-NotiExtension.release.xcconfig"; sourceTree = "<group>"; };
 		88AF5C3330061EFB00462A7E /* templateProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = templateProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		88AF5C4F30061F2C00462A7E /* NotiExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NotiExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		88AF5C5130061F2C00462A7E /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
 		88AF5C5330061F2C00462A7E /* UserNotificationsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotificationsUI.framework; path = System/Library/Frameworks/UserNotificationsUI.framework; sourceTree = SDKROOT; };
 		F371DC36A3B544D513146E11 /* Pods-templateProject.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-templateProject.debug.xcconfig"; path = "Target Support Files/Pods-templateProject/Pods-templateProject.debug.xcconfig"; sourceTree = "<group>"; };
@@ -60,13 +44,6 @@
 			);
 			target = 88AF5C3230061EFB00462A7E /* templateProject */;
 		};
-		88AF5C6230061F2C00462A7E /* Exceptions for "NotiExtension" folder in "NotiExtension" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 88AF5C4E30061F2C00462A7E /* NotiExtension */;
-		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -76,14 +53,6 @@
 				88AF5C4530061EFD00462A7E /* Exceptions for "templateProject" folder in "templateProject" target */,
 			);
 			path = templateProject;
-			sourceTree = "<group>";
-		};
-		88AF5C5530061F2C00462A7E /* NotiExtension */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				88AF5C6230061F2C00462A7E /* Exceptions for "NotiExtension" folder in "NotiExtension" target */,
-			);
-			path = NotiExtension;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -98,16 +67,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		88AF5C4C30061F2C00462A7E /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				88AF5C5430061F2C00462A7E /* UserNotificationsUI.framework in Frameworks */,
-				88AF5C5230061F2C00462A7E /* UserNotifications.framework in Frameworks */,
-				88F6ECD3E3E7CD3A6621D306 /* Pods_NotiExtension.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -115,7 +74,6 @@
 			isa = PBXGroup;
 			children = (
 				88AF5C3530061EFB00462A7E /* templateProject */,
-				88AF5C5530061F2C00462A7E /* NotiExtension */,
 				88AF5C5030061F2C00462A7E /* Frameworks */,
 				88AF5C3430061EFB00462A7E /* Products */,
 				C3C360FB46474BCEFDFC0244 /* Pods */,
@@ -126,7 +84,6 @@
 			isa = PBXGroup;
 			children = (
 				88AF5C3330061EFB00462A7E /* templateProject.app */,
-				88AF5C4F30061F2C00462A7E /* NotiExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -173,7 +130,6 @@
 			buildRules = (
 			);
 			dependencies = (
-				88AF5C5D30061F2C00462A7E /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				88AF5C3530061EFB00462A7E /* templateProject */,
@@ -182,27 +138,6 @@
 			productName = templateProject;
 			productReference = 88AF5C3330061EFB00462A7E /* templateProject.app */;
 			productType = "com.apple.product-type.application";
-		};
-		88AF5C4E30061F2C00462A7E /* NotiExtension */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 88AF5C5F30061F2C00462A7E /* Build configuration list for PBXNativeTarget "NotiExtension" */;
-			buildPhases = (
-				32550127668790A1C2C5BD72 /* [CP] Check Pods Manifest.lock */,
-				88AF5C4B30061F2C00462A7E /* Sources */,
-				88AF5C4C30061F2C00462A7E /* Frameworks */,
-				88AF5C4D30061F2C00462A7E /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				88AF5C5530061F2C00462A7E /* NotiExtension */,
-			);
-			name = NotiExtension;
-			productName = NotiExtension;
-			productReference = 88AF5C4F30061F2C00462A7E /* NotiExtension.appex */;
-			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -215,9 +150,6 @@
 				LastUpgradeCheck = 2630;
 				TargetAttributes = {
 					88AF5C3230061EFB00462A7E = {
-						CreatedOnToolsVersion = 26.3;
-					};
-					88AF5C4E30061F2C00462A7E = {
 						CreatedOnToolsVersion = 26.3;
 					};
 				};
@@ -240,20 +172,12 @@
 			projectRoot = "";
 			targets = (
 				88AF5C3230061EFB00462A7E /* templateProject */,
-				88AF5C4E30061F2C00462A7E /* NotiExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		88AF5C3130061EFB00462A7E /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		88AF5C4D30061F2C00462A7E /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -279,28 +203,6 @@
 			);
 			outputPaths = (
 				"$(DERIVED_FILE_DIR)/Pods-templateProject-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		32550127668790A1C2C5BD72 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-NotiExtension-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -387,22 +289,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		88AF5C4B30061F2C00462A7E /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		88AF5C5D30061F2C00462A7E /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 88AF5C4E30061F2C00462A7E /* NotiExtension */;
-			targetProxy = 88AF5C5C30061F2C00462A7E /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		88AF5C4730061EFD00462A7E /* Debug */ = {
@@ -602,64 +489,6 @@
 			};
 			name = Release;
 		};
-		88AF5C6030061F2C00462A7E /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1B899E8EB95E26EBAD00037E /* Pods-NotiExtension.debug.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = NotiExtension/NotiExtension.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = NotiExtension/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = NotiExtension;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.oneothergame.templateProject.NotiExtension;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		88AF5C6130061F2C00462A7E /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 739A03D804A29929DC571E88 /* Pods-NotiExtension.release.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = NotiExtension/NotiExtension.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = NotiExtension/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = NotiExtension;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.oneothergame.templateProject.NotiExtension;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -677,15 +506,6 @@
 			buildConfigurations = (
 				88AF5C4730061EFD00462A7E /* Debug */,
 				88AF5C4830061EFD00462A7E /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		88AF5C5F30061F2C00462A7E /* Build configuration list for PBXNativeTarget "NotiExtension" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				88AF5C6030061F2C00462A7E /* Debug */,
-				88AF5C6130061F2C00462A7E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
